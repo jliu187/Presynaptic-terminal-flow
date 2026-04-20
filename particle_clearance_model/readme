@@ -1,0 +1,17 @@
+Dependencies: COMSOL Version 6.3
+
+OS: Tested on Linux Mint Ver. 22.1
+
+Installation Guide:
+Assuming COMSOL is installed and the user has a license, simply open the file to view the simulation.
+
+Install Time: <5 mins
+
+Demo:
+On the COMSOL GUI, there will be four tabs on the left: Global Definitions, Component 1, Study 1 and Results. Global Definitions contains parameter definitions; Component 1 contains the PDEs, model domain and function definitions; Study 1 contains settings for numerically solving the PDEs; Results contain data of simulations that have already been run. In the "Free Particles" tab of results are simulations of particle flow with or without filopodia (i.e. different flow speeds), which should match the data in Figure 5C when the simulation is complete.
+
+Runtime: 5-10 mins
+
+
+
+
